@@ -32,6 +32,8 @@ Methamphetamine
 Cannabis (in excessive or uncontrolled use)
 
 Prescription drugs (benzodiazepines, stimulants)
+
+
  [for more](https://fitgoals36.blogspot.com/2025/07/addiction-recovery-reclaiming-health.html)
 
 ## Health Effects:
@@ -61,6 +63,8 @@ Withdrawal symptoms during attempts to stop
 ## Path to Recovery:
 
 Medical detox and supervised withdrawal:
+
+
 for more details click this link:
 https://fitgoals36.blogspot.com/
 
