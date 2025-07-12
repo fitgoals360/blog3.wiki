@@ -32,7 +32,7 @@ Methamphetamine
 Cannabis (in excessive or uncontrolled use)
 
 Prescription drugs (benzodiazepines, stimulants)
-[for more](https://fitgoals36.blogspot.com/2025/07/addiction-recovery-reclaiming-health.html)
+ [for more](https://fitgoals36.blogspot.com/2025/07/addiction-recovery-reclaiming-health.html)
 
 ## Health Effects:
 
